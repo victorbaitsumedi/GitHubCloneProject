@@ -1,1 +1,1 @@
-a new file with feature improvements
+This is a new feature.
